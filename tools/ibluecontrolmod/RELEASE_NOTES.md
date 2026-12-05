@@ -17,6 +17,7 @@ Bluetooth controller port board for the GameCube (PCB marking "V1.1").
 
 Boot and video, flashing over Bluetooth and going back with a 30 s reset, 8BitDo GameCube Mod
 Kit incl. analog triggers and rumble, Xbox One controller incl. rumble, NSO GameCube controller,
+4 controllers at once (2× Xbox Series, 8BitDo, NSO) incl. fast reconnect after a console restart,
 soft off and wake with the 8BitDo and the NSO pad, solid green top LED, sleep mode, GBA link
 with Final Fantasy Crystal Chronicles (sleep mode) and Pokémon Colosseum ↔ LeafGreen (with a
 BT controller).

@@ -34,6 +34,7 @@ Tested on a GameCube with PicoBoot, video over the analog output.
 | **8BitDo GameCube Mod Kit**: detection, analog triggers, **rumble** | ✅ |
 | Xbox One controller incl. rumble | ✅ |
 | **Nintendo Switch 2 / NSO GameCube controller** (with the fixes from RyanCopley/BlueRetro) | ✅ |
+| **4 controllers at once** (2× Xbox Series, 8BitDo Mod Kit, NSO GameCube pad): pairing and fast reconnect after a console restart | ✅ |
 | Two NSO GameCube controllers at once | ⏳ test pending |
 | **Soft off** with L + R + Start + D-pad right and wake by controller (8BitDo and NSO pad) | ✅ |
 | Top LED solid green while the console is on | ✅ |
