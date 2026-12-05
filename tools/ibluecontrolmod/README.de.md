@@ -35,7 +35,7 @@ Getestet auf einer GameCube mit PicoBoot, Bild über den Analog-Ausgang.
 | Xbox-One-Controller inkl. Rumble | ✅ |
 | **Nintendo Switch 2 / NSO GameCube Controller** (mit den Fixes aus RyanCopley/BlueRetro) | ✅ |
 | **4 Controller gleichzeitig** (2× Xbox Series, 8BitDo Mod Kit, NSO-GameCube-Pad): Koppeln und schnelles Wiederverbinden nach Neustart der Konsole | ✅ |
-| Zwei NSO-GameCube-Controller gleichzeitig | ⏳ Test ausstehend |
+| Zwei NSO-GameCube-Controller gleichzeitig, Wiederverbinden bei 4 Neustarts hintereinander | ✅ |
 | **Soft-Off** mit L + R + Start + D-Pad rechts und Aufwecken per Controller (8BitDo und NSO-Pad) | ✅ |
 | Obere LED dauerhaft grün, solange die Konsole an ist | ✅ |
 | Rumble ab Werk eingeschaltet (Advanced Config → Accessories) | ⏳ Test ausstehend |
