@@ -6,6 +6,7 @@ Bluetooth controller port board for the GameCube (PCB marking "V1.1").
 * **8BitDo GameCube Mod Kit:** detected, with analog triggers and rumble
 * **Nintendo Switch 2 / NSO GameCube controller** fixes from RyanCopley/BlueRetro (several pads at once, no more lock-outs after a bad pairing)
 * All BlueRetro improvements since v1.9, which the stock firmware is based on
+* **Soft off with a controller:** L + R + Start + D-pad right turns the console dark and all LEDs off; switching a controller back on wakes it (the power button stays on)
 * **Rumble enabled out of the box**
 * **Top LED like the stock firmware:** solid green while the console is on, red in sleep mode
 * **Sleep mode** (hold the reset button for 3 s while powering on), e.g. for Final Fantasy
@@ -15,7 +16,8 @@ Bluetooth controller port board for the GameCube (PCB marking "V1.1").
 ## Tested
 
 Boot and video, flashing over Bluetooth and going back with a 30 s reset, 8BitDo GameCube Mod
-Kit incl. analog triggers and rumble, Xbox One controller incl. rumble, sleep mode, GBA link
+Kit incl. analog triggers and rumble, Xbox One controller incl. rumble, NSO GameCube controller,
+soft off and wake with the 8BitDo and the NSO pad, solid green top LED, sleep mode, GBA link
 with Final Fantasy Crystal Chronicles (sleep mode) and Pokémon Colosseum ↔ LeafGreen (with a
 BT controller).
 
@@ -49,7 +51,7 @@ channel [Konsolenschatz](https://www.youtube.com/@Konsolenschatz).
 ---
 
 **Deutsch:** Aktuelles BlueRetro für das AliExpress-Board „iBlueControlMod“ mit Unterstützung
-für das 8BitDo GameCube Mod Kit (analoge Schultertasten, Rumble), Fixes für den NSO-GameCube-Controller, Rumble ab Werk, obere LED wie im Original (dauerhaft grün), Schlafmodus
+für das 8BitDo GameCube Mod Kit (analoge Schultertasten, Rumble), Fixes für den NSO-GameCube-Controller, Soft-Off per Controller (L + R + Start + D-Pad rechts, Aufwecken durch Einschalten eines Controllers), Rumble ab Werk, obere LED wie im Original (dauerhaft grün), Schlafmodus
 (Reset-Taste beim Einschalten 3 s halten) und funktionierendem GBA-Link. `BlueRetro_iblue_gc.bin`
 über https://blueretro.io/ota.html flashen; zurück zur Original-Firmware mit 30 s Reset-Taste.
 [Ausführliche Anleitung auf Deutsch](https://github.com/konsolenschatz/BlueRetro-iBlueControlMod/blob/master/tools/ibluecontrolmod/README.de.md)

@@ -33,7 +33,10 @@ Tested on a GameCube with PicoBoot, video over the analog output.
 | Flashing over Bluetooth (blueretro.io/ota.html) and going back with a 30 s reset | ✅ |
 | **8BitDo GameCube Mod Kit**: detection, analog triggers, **rumble** | ✅ |
 | Xbox One controller incl. rumble | ✅ |
-| **Nintendo Switch 2 / NSO GameCube controller** (with the fixes from RyanCopley/BlueRetro) | ⏳ test pending |
+| **Nintendo Switch 2 / NSO GameCube controller** (with the fixes from RyanCopley/BlueRetro) | ✅ |
+| Two NSO GameCube controllers at once | ⏳ test pending |
+| **Soft off** with L + R + Start + D-pad right and wake by controller (8BitDo and NSO pad) | ✅ |
+| Top LED solid green while the console is on | ✅ |
 | Rumble enabled out of the box (Advanced config → Accessories) | ⏳ test pending |
 | **Sleep mode** (hold the reset button for 3 s while powering on) | ✅ |
 | GBA link in sleep mode: Final Fantasy Crystal Chronicles with the GBA as controller | ✅ |
